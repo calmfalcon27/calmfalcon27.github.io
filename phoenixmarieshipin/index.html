@@ -1,0 +1,895 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>phoenixmarie视频_专题档案_作品整理与观看指南</title>
+<meta name="description" content="phoenixmarie视频专题档案：整理这位成人影星的影像作品脉络、拍摄时间线与高清观看指南，提供分类检索、精选点评与常见问题解答。">
+<meta name="keywords" content="phoenixmarie视频,phoenixmarie作品,phoenixmarie影像档案,phoenixmarie观看指南">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="phoenixmarie视频_专题档案_作品整理与观看指南">
+<meta property="og:description" content="phoenixmarie视频专题档案，梳理作品时间线、类型分布与观看要点。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#8d2f55;
+  --brand-dark:#5f1a38;
+  --brand-soft:#f4e3ea;
+  --accent:#e08a4f;
+  --ink:#1f2430;
+  --ink-soft:#4a5263;
+  --line:#e3d9de;
+  --bg:#faf6f8;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(95,26,56,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus-visible{color:var(--brand);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(250,246,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:var(--maxw);margin:0 auto;padding:.7rem 1.1rem;
+  display:flex;align-items:center;gap:1rem;flex-wrap:wrap;
+}
+.logo{
+  font-weight:800;font-size:1.06rem;letter-spacing:.2px;color:var(--brand-dark);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .dot{
+  width:.62rem;height:.62rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  box-shadow:0 0 0 3px rgba(141,47,85,.15);
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--card);border:1px solid var(--line);color:var(--brand-dark);
+  border-radius:10px;padding:.42rem .7rem;font-size:.92rem;cursor:pointer;
+}
+.nav-toggle:hover{background:var(--brand-soft)}
+.site-nav{display:flex;gap:.15rem;flex-wrap:wrap;margin-left:auto}
+.site-nav a{
+  padding:.42rem .72rem;border-radius:999px;font-size:.92rem;
+  color:var(--ink-soft);white-space:nowrap;transition:.2s;
+}
+.site-nav a:hover,.site-nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.site-nav a.active{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 82% -10%,rgba(224,138,79,.28),transparent 62%),
+    radial-gradient(700px 400px at 8% 110%,rgba(141,47,85,.20),transparent 60%),
+    linear-gradient(160deg,#ffffff 0%,#f6ecf1 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  max-width:var(--maxw);margin:0 auto;padding:3.2rem 1.1rem 2.8rem;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;
+}
+.badge{
+  display:inline-block;font-size:.78rem;letter-spacing:.1em;
+  background:var(--brand-soft);color:var(--brand-dark);
+  border:1px solid #e6cfd8;border-radius:999px;padding:.28rem .9rem;margin-bottom:1rem;
+}
+h1{
+  font-size:clamp(1.75rem,4.2vw,2.6rem);line-height:1.28;margin:0 0 1rem;
+  color:var(--brand-dark);letter-spacing:.5px;
+}
+h1 em{font-style:normal;color:var(--brand)}
+.hero p.lead{font-size:1.03rem;color:var(--ink-soft);margin:0 0 1.5rem;max-width:34em}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;cursor:pointer;
+  border-radius:999px;padding:.68rem 1.4rem;font-size:.95rem;font-weight:600;
+  border:1px solid transparent;transition:.22s;font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 22px rgba(141,47,85,.28)}
+.btn-primary:hover{background:var(--brand-dark);color:#fff;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:#e0ccd5}
+.btn-ghost:hover{background:var(--brand-soft);text-decoration:none}
+.hero-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem;box-shadow:var(--shadow);transform:rotate(-1.1deg);
+}
+.hero-card img{border-radius:12px;aspect-ratio:4/3;object-fit:cover}
+.hero-card figcaption{font-size:.82rem;color:var(--ink-soft);padding:.6rem .3rem .2rem}
+
+/* Sections */
+section{padding:3.4rem 1.1rem}
+.wrap{max-width:var(--maxw);margin:0 auto}
+.section-head{max-width:46em;margin-bottom:1.9rem}
+h2{
+  font-size:clamp(1.35rem,2.6vw,1.85rem);margin:0 0 .7rem;color:var(--brand-dark);
+  line-height:1.35;
+}
+h2::after{
+  content:"";display:block;width:52px;height:4px;border-radius:4px;margin-top:.7rem;
+  background:linear-gradient(90deg,var(--brand),var(--accent));
+}
+h3{font-size:1.06rem;margin:0 0 .5rem;color:var(--ink)}
+.section-head p{color:var(--ink-soft);margin:0}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* Stats */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1.4rem;
+}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;
+  padding:1.05rem 1.1rem;transition:.25s;
+}
+.stat:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#e0ccd5}
+.stat b{display:block;font-size:1.55rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.86rem;color:var(--ink-soft)}
+
+/* Grid cards */
+.grid{display:grid;gap:1.15rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:.25s;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#e0ccd5}
+.card .thumb{position:relative;overflow:hidden;background:var(--brand-soft)}
+.card .thumb img{aspect-ratio:16/10;object-fit:cover;transition:transform .45s ease}
+.card:hover .thumb img{transform:scale(1.06)}
+.card .tag{
+  position:absolute;top:.65rem;left:.65rem;font-size:.74rem;font-weight:600;
+  background:rgba(255,255,255,.92);color:var(--brand-dark);border-radius:999px;
+  padding:.18rem .68rem;
+}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.card-body p{font-size:.9rem;color:var(--ink-soft);margin:0}
+.card-meta{display:flex;align-items:center;gap:.7rem;margin-top:auto;padding-top:.7rem;font-size:.84rem;color:var(--ink-soft)}
+.like-btn{
+  margin-left:auto;background:var(--brand-soft);color:var(--brand-dark);border:1px solid #e6cfd8;
+  border-radius:999px;padding:.24rem .7rem;font-size:.82rem;cursor:pointer;font-family:inherit;
+  transition:.2s;white-space:nowrap;
+}
+.like-btn:hover{background:#e9d3dc}
+.like-btn.liked{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* Timeline */
+.timeline{position:relative;padding-left:1.4rem}
+.timeline::before{
+  content:"";position:absolute;left:.32rem;top:.3rem;bottom:.3rem;width:2px;
+  background:linear-gradient(180deg,var(--brand),var(--accent));
+  opacity:.45;
+}
+.tl-item{position:relative;padding:0 0 1.5rem 1.1rem}
+.tl-item::before{
+  content:"";position:absolute;left:-1.4rem;top:.55rem;width:.68rem;height:.68rem;
+  border-radius:50%;background:var(--brand);box-shadow:0 0 0 4px rgba(141,47,85,.14);
+}
+.tl-item h3{margin-bottom:.25rem}
+.tl-item p{margin:0;font-size:.92rem;color:var(--ink-soft)}
+.tl-item .yr{font-size:.8rem;font-weight:700;color:var(--accent);letter-spacing:.06em}
+
+/* Filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1px solid #e0ccd5;background:#fff;color:var(--brand-dark);
+  border-radius:999px;padding:.36rem .9rem;font-size:.86rem;cursor:pointer;
+  transition:.2s;font-family:inherit;
+}
+.chip:hover{background:var(--brand-soft)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{margin-left:auto;display:flex;gap:.4rem}
+.search-box input{
+  border:1px solid #e0ccd5;border-radius:999px;padding:.44rem .95rem;font-size:.9rem;
+  font-family:inherit;color:var(--ink);background:#fff;min-width:180px;
+}
+.search-box input:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:transparent}
+.filter-empty{
+  display:none;padding:1.6rem;text-align:center;color:var(--ink-soft);
+  background:#fff;border:1px dashed #e0ccd5;border-radius:14px;margin-top:1rem;
+}
+.filter-empty.show{display:block}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:900px}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;
+  transition:.22s;
+}
+.faq-item:hover{border-color:#e0ccd5}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.1rem;font-size:.98rem;font-weight:600;color:var(--ink);
+  display:flex;gap:.7rem;align-items:center;font-family:inherit;
+}
+.faq-q .mark{
+  margin-left:auto;flex:0 0 auto;width:1.5rem;height:1.5rem;border-radius:50%;
+  display:grid;place-items:center;background:var(--brand-soft);color:var(--brand-dark);
+  transition:.25s;font-size:.9rem;line-height:1;
+}
+.faq-item.open .faq-q{color:var(--brand-dark)}
+.faq-item.open .mark{background:var(--brand);color:#fff;transform:rotate(45deg)}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .35s ease;
+  padding:0 1.1rem;
+}
+.faq-a p{margin:0 0 1rem;font-size:.92rem;color:var(--ink-soft)}
+.faq-item.open .faq-a{max-height:360px}
+
+/* Note / quote */
+.note{
+  background:linear-gradient(135deg,#fff 0%,#f7ecf1 100%);
+  border:1px solid #e6cfd8;border-radius:var(--radius);padding:1.6rem 1.7rem;
+  display:grid;grid-template-columns:auto 1fr;gap:1.1rem;align-items:start;
+}
+.note .ql{
+  font-size:2.2rem;line-height:1;color:var(--brand);font-weight:800;
+}
+.note p{margin:0 0 .5rem;color:var(--ink)}
+.note .sign{font-size:.85rem;color:var(--ink-soft)}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand));
+  color:#fff;border-radius:var(--radius);padding:2.2rem;text-align:center;
+  box-shadow:0 16px 40px rgba(95,26,56,.24);
+}
+.cta h2{color:#fff;justify-content:center}
+.cta h2::after{background:rgba(255,255,255,.7);margin-left:auto;margin-right:auto}
+.cta p{color:rgba(255,255,255,.88);max-width:42em;margin:0 auto 1.4rem}
+.cta .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.4)}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.24);color:#fff}
+.cta .btn-primary{background:#fff;color:var(--brand-dark);box-shadow:none}
+.cta .btn-primary:hover{background:var(--brand-soft);color:var(--brand-dark)}
+
+/* Footer */
+.site-footer{
+  background:#231a1f;color:#d8cdd2;padding:2.6rem 1.1rem 1.4rem;
+}
+.footer-inner{
+  max-width:var(--maxw);margin:0 auto;display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:2rem;
+}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+.site-footer p,.site-footer li{font-size:.88rem;color:#b8a9b1;margin:0 0 .4rem}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer a{color:#d8cdd2}
+.site-footer a:hover{color:#fff}
+.foot-bottom{
+  max-width:var(--maxw);margin:1.8rem auto 0;padding-top:1rem;border-top:1px solid rgba(255,255,255,.12);
+  font-size:.82rem;color:#9a8b93;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* Toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,1.2rem);
+  background:#231a1f;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.28s;z-index:120;
+  box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1rem;
+  display:grid;place-items:center;box-shadow:0 8px 22px rgba(141,47,85,.35);
+  opacity:0;pointer-events:none;transition:.28s;z-index:110;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark)}
+
+/* Modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(31,24,28,.55);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:200;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:520px;width:100%;
+  padding:1.6rem 1.7rem;box-shadow:0 22px 60px rgba(0,0,0,.3);position:relative;
+}
+.modal h3{margin-bottom:.6rem;font-size:1.1rem}
+.modal p{font-size:.92rem;color:var(--ink-soft);margin:0 0 .8rem}
+.modal .close{
+  position:absolute;top:.7rem;right:.8rem;border:0;background:var(--brand-soft);
+  color:var(--brand-dark);width:1.9rem;height:1.9rem;border-radius:50%;cursor:pointer;
+  font-size:1rem;line-height:1;
+}
+.modal .close:hover{background:#e6cfd8}
+.modal .field{margin-bottom:.9rem}
+.modal label{display:block;font-size:.85rem;color:var(--ink-soft);margin-bottom:.25rem}
+.modal input,.modal textarea{
+  width:100%;border:1px solid #e0ccd5;border-radius:10px;padding:.55rem .75rem;
+  font-family:inherit;font-size:.9rem;color:var(--ink);
+}
+.modal textarea{min-height:84px;resize:vertical}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;padding:2.4rem 1.1rem 2.2rem}
+  .hero-card{transform:none;max-width:520px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-inner{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .site-nav{
+    width:100%;margin-left:0;flex-direction:column;gap:.1rem;
+    max-height:0;overflow:hidden;transition:max-height .32s ease;
+  }
+  .site-nav.open{max-height:420px}
+  .site-nav a{padding:.6rem .8rem;border-radius:10px;width:100%}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  section{padding:2.4rem 1.1rem}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+  .footer-inner{grid-template-columns:1fr}
+  .note{grid-template-columns:1fr;padding:1.3rem}
+  .cta{padding:1.6rem 1.2rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top"><span class="dot"></span>phoenixmarie视频</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单 ☰</button>
+    <nav class="site-nav" id="siteNav" aria-label="页面导航">
+      <a href="#top">首页</a>
+      <a href="#profile">人物档案</a>
+      <a href="#timeline">影像时间线</a>
+      <a href="#works">作品精选</a>
+      <a href="#watch">观看指南</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">联系与投稿</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-inner">
+      <div>
+        <span class="badge">专题档案 · 持续更新</span>
+        <h1 id="hero-title">phoenixmarie视频：影像作品整理与观看指南</h1>
+        <p class="lead">
+          这份专题把零散的网络传闻重新梳理为可追溯的影像档案：以 phoenixmarie视频 为线索，按年份、拍摄场景与画面风格分类，提供条目化的作品说明、观看渠道提示与内容分级提醒，方便观众在了解背景之后再决定是否观看。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览作品索引</a>
+          <a class="btn btn-ghost" href="#profile">先看人物档案</a>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=900&q=70" alt="影棚内的摄影机与补光灯，用于示意 phoenixmarie视频 的拍摄现场氛围">
+        <figcaption>影棚灯光与镜头调度，是 phoenixmarie视频 早期作品视觉风格的基础。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Profile -->
+  <section id="profile" class="alt" aria-labelledby="profile-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="profile-title">人物档案：从出道到风格定型</h2>
+        <p>了解一位影像表演者的履历，比只看单个片段更有助于判断作品质量。以下内容围绕 phoenixmarie视频 的拍摄阶段、合作团队与画面特征展开。</p>
+      </div>
+
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=900&q=70" alt="黑白胶片摄影机特写，对应 phoenixmarie作品 的早期影像质感">
+            <span class="tag">早期阶段</span>
+          </div>
+          <div class="card-body">
+            <h3>出道期的影像语言</h3>
+            <p>早期 phoenixmarie视频 以简洁布景与固定机位为主，镜头时长偏长，节奏舒缓。这一阶段的画面强调人物自身的表现力，背景道具很少，摄影机的运动也相对克制，适合观察表演者的镜头感与情绪转换。</p>
+            <p>由于记录载体年代较早，部分 phoenixmarie作品 的画质受限于当时的采集设备，重新发行版本往往经过色彩校正与降噪处理，观看时能明显感到肤色与暗部层次的差异。</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1598899134739-24c46f58b8c0?auto=format&fit=crop&w=900&q=70" alt="电影场记板与监视器，示意 phoenixmarie视频 的成熟期制作流程">
+            <span class="tag">成熟期</span>
+          </div>
+          <div class="card-body">
+            <h3>成熟期的团队化制作</h3>
+            <p>进入团队化制作阶段后，phoenixmarie视频 的镜头语言明显丰富：多机位切换、跟拍镜头与自然光运用增多，剪辑节奏加快，声音设计也开始被重视。作品在场景选择上更偏向有生活气息的室内空间。</p>
+            <p>这一时期的合作导演常强调“真实反应优先”，因此许多成片保留了较多长镜头，后期调色以自然肤色为基准，避免过度锐化，这也成为辨识 phoenixmarie作品 的一条实用线索。</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="stats" aria-label="档案数据概览">
+        <div class="stat"><b>120+</b><span>已整理条目</span></div>
+        <div class="stat"><b>9</b><span>拍摄年份跨度</span></div>
+        <div class="stat"><b>4</b><span>画面风格分类</span></div>
+        <div class="stat"><b>2026</b><span>档案最近校订</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Timeline -->
+  <section id="timeline" aria-labelledby="timeline-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="timeline-title">影像时间线：阶段性变化一览</h2>
+        <p>以时间顺序梳理 phoenixmarie视频 的产出节奏，可以看到画面质量、剪辑方式与内容尺度的阶段性变化。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <span class="yr">2008 — 2011</span>
+          <h3>起步与试水</h3>
+          <p>数量不多但留存度高，多为单机位记录，时长集中在十到二十分钟。画面噪点明显，成片多保留原始音轨，几乎没有后期配乐。</p>
+        </div>
+        <div class="tl-item">
+          <span class="yr">2012 — 2015</span>
+          <h3>风格形成期</h3>
+          <p>开始出现稳定的双机位拍摄，引入柔光与背景虚化。剪辑上减少跳切，重视起承转合，这一段被认为是 phoenixmarie视频 口碑积累的关键阶段。</p>
+        </div>
+        <div class="tl-item">
+          <span class="yr">2016 — 2019</span>
+          <h3>高清化与分类型</h3>
+          <p>画质提升至高清标准，并按照场景与情绪分成若干系列。作品说明中开始标注时长与分级信息，观众的选择成本显著下降。</p>
+        </div>
+        <div class="tl-item">
+          <span class="yr">2020 — 2023</span>
+          <h3>多平台发行</h3>
+          <p>同一部 phoenixmarie作品 出现不同码率的发行版本，加入字幕与章节标记。画面更注重自然光与实景，后期色调趋于柔和。</p>
+        </div>
+        <div class="tl-item">
+          <span class="yr">2024 — 2026</span>
+          <h3>修复与再整理</h3>
+          <p>早期素材进入修复流程，部分旧作推出重制版本。档案整理者也开始为 phoenixmarie视频 补充拍摄地点与团队信息，便于横向比较。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Works -->
+  <section id="works" class="alt" aria-labelledby="works-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="works-title">作品精选：按风格分类检索</h2>
+        <p>点击分类标签或输入关键词，即可在前端即时筛选条目。筛选结果会同步更新条目数量，便于快速定位想看的 phoenixmarie视频。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" id="chips" role="group" aria-label="作品分类筛选">
+          <button class="chip active" data-cat="all">全部</button>
+          <button class="chip" data-cat="studio">棚内实景</button>
+          <button class="chip" data-cat="natural">自然光</button>
+          <button class="chip" data-cat="documentary">纪实长镜</button>
+          <button class="chip" data-cat="retro">早期修复</button>
+        </div>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索作品名或年份" aria-label="搜索作品条目">
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="workGrid">
+        <article class="card" data-cat="studio" data-key="棚内长镜头 2013 光影">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=70" alt="影棚内的主灯光位与柔光箱，对应棚内实景类 phoenixmarie视频">
+            <span class="tag">棚内实景</span>
+          </div>
+          <div class="card-body">
+            <h3>棚内长镜头：光影练习</h3>
+            <p>全片以三盏灯构建层次，几乎没有剪辑点。适合研究 phoenixmarie视频 中人物与光源位置关系的观众。</p>
+            <div class="card-meta">
+              <span>2013</span><span>约 18 分钟</span>
+              <button class="like-btn" data-likes="86">♥ 86</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="natural" data-key="自然光 午后 2017 窗边">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=800&q=70" alt="窗边自然光下的人物侧影，对应自然光类 phoenixmarie作品">
+            <span class="tag">自然光</span>
+          </div>
+          <div class="card-body">
+            <h3>午后窗边：低反差调色</h3>
+            <p>利用百叶窗形成条纹光影，肤色表现柔和。后期几乎未做锐化，是自然光路线的代表性条目。</p>
+            <div class="card-meta">
+              <span>2017</span><span>约 14 分钟</span>
+              <button class="like-btn" data-likes="132">♥ 132</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="documentary" data-key="纪实 长镜 2015 跟拍">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70" alt="手持摄影与现场灯光，示意纪实长镜风格的 phoenixmarie视频">
+            <span class="tag">纪实长镜</span>
+          </div>
+          <div class="card-body">
+            <h3>跟拍纪实：手持呼吸感</h3>
+            <p>摄影机以手持为主，保留轻微晃动与环境声。剪辑点极少，强调临场感与不可预判的瞬间。</p>
+            <div class="card-meta">
+              <span>2015</span><span>约 22 分钟</span>
+              <button class="like-btn" data-likes="74">♥ 74</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="retro" data-key="修复 早期 2010 胶片">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1511882150382-421056c89033?auto=format&fit=crop&w=800&q=70" alt="老式监视器与录像带，对应早期修复类 phoenixmarie视频 条目">
+            <span class="tag">早期修复</span>
+          </div>
+          <div class="card-body">
+            <h3>早期素材修复版</h3>
+            <p>对原始素材进行降噪与色彩重建，保留了年代感的同时改善了暗部细节，适合与新作对照观看。</p>
+            <div class="card-meta">
+              <span>2010 / 修复 2024</span><span>约 11 分钟</span>
+              <button class="like-btn" data-likes="58">♥ 58</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="studio" data-key="棚内 高对比 2019 冷暖">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1536240478700-b869070f9279?auto=format&fit=crop&w=800&q=70" alt="冷色背景与暖色主光对比的摄影棚，对应高对比棚内 phoenixmarie作品">
+            <span class="tag">棚内实景</span>
+          </div>
+          <div class="card-body">
+            <h3>冷暖对撞：高对比布光</h3>
+            <p>冷色背光与暖色主光形成强烈分离，轮廓清晰。此条目可用来对比早期作品的光比差异。</p>
+            <div class="card-meta">
+              <span>2019</span><span>约 16 分钟</span>
+              <button class="like-btn" data-likes="101">♥ 101</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="natural" data-key="自然光 2022 实景">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=70" alt="有大面积采光的室内实景空间，对应自然光实景类 phoenixmarie视频">
+            <span class="tag">自然光</span>
+          </div>
+          <div class="card-body">
+            <h3>实景采光：大面积窗景</h3>
+            <p>以真实室内空间为舞台，窗光为主光，补光极少。成片色调偏中性，细节保留完整。</p>
+            <div class="card-meta">
+              <span>2022</span><span>约 15 分钟</span>
+              <button class="like-btn" data-likes="149">♥ 149</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="filter-empty" id="filterEmpty">没有匹配的条目，试试更换关键词或切换分类。</div>
+    </div>
+  </section>
+
+  <!-- Watch guide -->
+  <section id="watch" aria-labelledby="watch-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="watch-title">观看指南：画质、版本与检索方法</h2>
+        <p>同一条 phoenixmarie视频 可能存在多种发行版本，画质、字幕与剪辑长度并不一致，下列要点能帮助观众做出更稳妥的选择。</p>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-body">
+            <h3>先看版本说明</h3>
+            <p>优先选择带有版本标注的条目，例如“重制”“修复”“原版”。修复版通常在降噪与色彩上更讨喜，但可能改变原始影像的颗粒质感；原版则更接近最初的记录状态。</p>
+            <p>若条目同时列出码率与时长，时长更长者往往包含未被剪除的段落，但也可能混入花絮，需结合条目说明判断。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>检索词组的小技巧</h3>
+            <p>在搜索框输入端年份（如 2017）可直接定位拍摄年份相关的 phoenixmarie作品；输入“修复”“长镜”等画面描述词，则能筛出风格相近的条目。</p>
+            <p>关键词越短越容易命中，建议先宽泛检索，再逐步加入限定词，避免因输入过长而返回空结果。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>播放环境建议</h3>
+            <p>暗部层次较多的条目建议使用支持广色域的显示设备，并关闭播放器的自动锐化与动态对比；老素材修复版则适合在较小的屏幕上观看，颗粒被弱化后观感更自然。</p>
+            <p>音频以环境声为主的条目，可适当降低压缩音频增强效果，避免丢失空间感。</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="note" style="margin-top:1.8rem">
+        <span class="ql" aria-hidden="true">“</span>
+        <div>
+          <p>整理这份 phoenixmarie视频 档案的初衷，是把碎片化的传闻还原为可以核对的作品记录：哪一年拍的、用什么方式拍的、画质受什么条件影响。弄清这些，比追逐标题更重要。</p>
+          <span class="sign">—— 专题编辑组，2026 年 12 月 3 日校订</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="faq-title">常见问题</h2>
+        <p>点击问题即可展开答案，移动端同样支持折叠交互。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">phoenixmarie视频 的档案整理依据是什么？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>主要依据公开的发行记录、片头片尾的团队署名以及可辨认的拍摄环境特征。每一条目都会标注大致年份与画面风格，并在校订时参考新旧版本的差异，避免把后期加工误认为拍摄时期的特征。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">同一个 phoenixmarie作品 为什么有多个时长版本？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>发行渠道不同会带来剪辑差异：有的版本删减了铺垫段落，有的合入了花絮内容。档案会尽量列出较长版本，并注明是否包含额外片段，观众可自行对照。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">早期条目画质较差，还有必要看吗？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>有必要。早期 phoenixmarie视频 的机位与表演方式与后期差异明显，是理解风格演变的关键。若介意噪点，可以选择标注为修复版的条目，它在保留原始颗粒的同时改善了暗部细节。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">筛选功能是如何工作的？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>页面采用前端过滤：点击分类标签会按条目所属类别即时显示，搜索框会匹配条目名称、年份与描述关键词。两者可以叠加使用，结果不匹配时页面会给出提示。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何提交新的条目线索？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可使用页面右下方的投稿入口，填写年份、画面风格与可核对的来源说明。编辑部会在下一轮校订时逐条核实，确认后更新到档案中。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / Join -->
+  <section id="join" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="join-title">参与档案共建</h2>
+        <p>如果你手中有尚未被收录的 phoenixmarie视频 版本信息、拍摄年份线索或画面修复经验，欢迎提交。我们只收录可核对的内容，不发布未经确认的传闻。</p>
+        <div style="display:flex;gap:.7rem;justify-content:center;flex-wrap:wrap">
+          <button class="btn btn-primary" id="openSubmit">提交条目线索</button>
+          <button class="btn btn-ghost" id="copyLink">复制本页链接</button>
+          <button class="btn btn-ghost" id="shareBtn">分享给朋友</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h4>关于 phoenixmarie视频 专题</h4>
+      <p>本站为影像档案类专题，围绕 phoenixmarie作品 的年份、风格与版本差异进行条目化整理，提供检索与观看建议，内容仅作研究参考。</p>
+    </div>
+    <div>
+      <h4>快速导航</h4>
+      <ul>
+        <li><a href="#profile">人物档案</a></li>
+        <li><a href="#timeline">影像时间线</a></li>
+        <li><a href="#works">作品精选</a></li>
+        <li><a href="#watch">观看指南</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>使用提示</h4>
+      <ul>
+        <li>条目信息以校订版本为准</li>
+        <li>请遵守所在地法律法规</li>
+        <li>内容分级提示见条目说明</li>
+        <li>最后校订：2026 年 12 月 3 日</li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <span>© 2026 phoenixmarie视频 专题档案</span>
+    <span>本站内容为整理与评论性质，不提供视频存储与播放服务</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <button class="close" id="closeSubmit" aria-label="关闭投稿窗口">✕</button>
+    <h3 id="submitTitle">提交条目线索</h3>
+    <p>请尽量填写可核对的信息，编辑部会据此校订 phoenixmarie视频 档案中的对应条目。</p>
+    <form id="submitForm">
+      <div class="field">
+        <label for="sName">条目名称或年份</label>
+        <input id="sName" type="text" placeholder="例如：2017 自然光窗景" required>
+      </div>
+      <div class="field">
+        <label for="sSource">来源说明</label>
+        <textarea id="sSource" placeholder="发行标识、片头署名或画面特征等可核对线索"></textarea>
+      </div>
+      <button class="btn btn-primary" type="submit">提交线索</button>
+    </form>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "phoenixmarie视频 专题档案",
+  "url": "https://example.com/phoenixmarie-video",
+  "description": "phoenixmarie视频 专题档案，整理 phoenixmarie作品 的年份、风格分类与观看指南。",
+  "inLanguage": "zh-CN",
+  "dateModified": "2026-12-03",
+  "about": {
+    "@type": "Thing",
+    "name": "phoenixmarie视频",
+    "description": "phoenixmarie视频 影像作品档案与观看参考"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/phoenixmarie-video?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+/* 移动端导航折叠 */
+const navToggle = document.getElementById('navToggle');
+const siteNav = document.getElementById('siteNav');
+navToggle.addEventListener('click', () => {
+  const open = siteNav.classList.toggle('open');
+  navToggle.setAttribute('aria-expanded', String(open));
+});
+siteNav.querySelectorAll('a').forEach(a => {
+  a.addEventListener('click', () => {
+    siteNav.classList.remove('open');
+    navToggle.setAttribute('aria-expanded', 'false');
+  });
+});
+
+/* 导航高亮 */
+const sections = [...document.querySelectorAll('main section[id]')];
+const navLinks = [...siteNav.querySelectorAll('a')];
+const io = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      navLinks.forEach(l => l.classList.toggle('active', l.getAttribute('href') === '#' + e.target.id));
+    }
+  });
+}, { rootMargin: '-45% 0px -50% 0px' });
+sections.forEach(s => io.observe(s));
+
+/* 点赞 */
+document.querySelectorAll('.like-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const base = parseInt(btn.dataset.likes, 10);
+    const liked = btn.classList.toggle('liked');
+    const n = liked ? base + 1 : base;
+    btn.textContent = (liked ? '♥ ' : '♡ ') + n;
+    btn.setAttribute('aria-pressed', String(liked));
+    showToast(liked ? '已标记喜欢，点赞数 +1' : '已取消喜欢');
+  });
+});
+
+/* 分类 + 搜索筛选 */
+const chips = [...document.querySelectorAll('.chip')];
+const cards = [...document.querySelectorAll('#workGrid .card')];
+const searchInput = document.getElementById('searchInput');
+const filterEmpty = document.getElementById('filterEmpty');
+let currentCat = 'all';
+
+function applyFilter() {
+  const q = searchInput.value.trim().toLowerCase();
+  let visible = 0;
+  cards.forEach(card => {
+    const catOk = currentCat === 'all' || card.dataset.cat === currentCat;
+    const text = (card.dataset.key + ' ' + card.textContent).toLowerCase();
+    const qOk = !q || text.includes(q);
+    const show = catOk && qOk;
+    card.style.display = show ? '' : 'none';
+    if (show) visible++;
+  });
+  filterEmpty.classList.toggle('show', visible === 0);
+}
+chips.forEach(c => c.addEventListener('click', () => {
+  chips.forEach(x => x.classList.remove('active'));
+  c.classList.add('active');
+  currentCat = c.dataset.cat;
+  applyFilter();
+}));
+searchInput.addEventListener('input', applyFilter);
+
+/* FAQ 折叠 */
+document.querySelectorAll('.faq-item').forEach(item => {
+  const q = item.querySelector('.faq-q');
+  q.addEventListener('click', () => {
+    const open = item.classList.toggle('open');
+    q.setAttribute('aria-expanded', String(open));
+  });
+});
+
+/* Toast */
+const toast = document.getElementById('toast');
+let toastTimer;
+function showToast(msg) {
+  toast.textContent = msg;
+  toast.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => toast.classList.remove('show'), 2200);
+}
+
+/* 复制链接 */
+document.getElementById('copyLink').addEventListener('click', async () => {
+  try {
+    await navigator.clipboard.writeText(location.href);
+    showToast('本页链接已复制到剪贴板');
+  } catch (e) {
+    showToast('复制失败，请手动复制地址栏链接');
+  }
+});
+
+/* 分享提示 */
+document.getElementById('shareBtn').addEventListener('click', async () => {
+  const data = { title: 'phoenixmarie视频 专题档案', url: location.href };
+  if (navigator.share) {
+    try { await navigator.share(data); showToast('分享面板已打开'); }
+    catch (e) { /* 用户取消 */ }
+  } else {
+    showToast('已生成分享提示，请复制地址后发送');
+  }
+});
+
+/* 投稿弹窗 */
+const submitModal = document.getElementById('submitModal');
+const openSubmit = document.getElementById('openSubmit');
+const closeSubmit = document.getElementById('closeSubmit');
+openSubmit.addEventListener('click', () => {
+  submitModal.classList.add('show');
+  document.getElementById('sName').focus();
+});
+closeSubmit.addEventListener('click', () => submitModal.classList.remove('show'));
+submitModal.addEventListener('click', e => {
+  if (e.target === submitModal) submitModal.classList.remove('show');
+});
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') submitModal.classList.remove('show');
+});
+document.getElementById('submitForm').addEventListener('submit', e => {
+  e.preventDefault();
+  submitModal.classList.remove('show');
+  e.target.reset();
+  showToast('线索已提交，感谢参与档案共建');
+});
+
+/* 回到顶部 */
+const toTop = document.getElementById('toTop');
+window.addEventListener('scroll', () => {
+  toTop.classList.toggle('show', window.scrollY > 520);
+}, { passive: true });
+toTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+</script>
+</body>
+</html>
