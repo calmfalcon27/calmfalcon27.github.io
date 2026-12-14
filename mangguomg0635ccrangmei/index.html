@@ -1,0 +1,871 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>芒果mg0635cc_芒果品牌数字平台_芒果生活方式资讯</title>
+<meta name="description" content="芒果mg0635cc是聚焦芒果品牌与芒果生活方式的官方信息平台，提供芒果产品资讯、品牌故事、会员服务与常见问题解答。">
+<meta name="keywords" content="芒果mg0635cc,芒果品牌,芒果生活方式,芒果资讯,芒果会员">
+<meta name="author" content="芒果mg0635cc">
+<meta name="theme-color" content="#0f766e">
+<meta property="og:title" content="芒果mg0635cc_芒果品牌数字平台_芒果生活方式资讯">
+<meta property="og:description" content="芒果mg0635cc是聚焦芒果品牌与芒果生活方式的官方信息平台，提供芒果产品资讯、品牌故事、会员服务与常见问题解答。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0f766e;
+  --brand-dark:#0b4f4a;
+  --brand-light:#d1faf4;
+  --accent:#f59e0b;
+  --accent-soft:#fef3c7;
+  --ink:#12312e;
+  --ink-soft:#4b6764;
+  --line:#d6e6e4;
+  --bg:#f6fbfa;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(15,118,110,.12);
+  --radius:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{color:var(--brand-dark);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.container{width:min(1180px,92vw);margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ===== 顶部导航 ===== */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,251,250,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.18rem;color:var(--brand-dark);letter-spacing:.3px}
+.logo:hover{text-decoration:none;color:var(--brand)}
+.logo-mark{
+  width:36px;height:36px;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,#fbbf24,#f59e0b 55%,#0f766e 130%);
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;
+  box-shadow:0 4px 12px rgba(245,158,11,.35);
+}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:1rem;color:var(--brand-dark);cursor:pointer;
+}
+.nav-toggle:hover{background:var(--brand-light)}
+.main-nav ul{display:flex;gap:.35rem;list-style:none;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;font-size:.94rem;color:var(--ink-soft);font-weight:600;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.main-nav a.active{background:var(--brand);color:#fff}
+.nav-cta{
+  background:var(--accent);color:#3b2400 !important;font-weight:700;padding:.45rem 1rem;border-radius:999px;
+  transition:transform .2s,background .2s;
+}
+.nav-cta:hover{background:#fbbf24 !important;transform:translateY(-1px);text-decoration:none}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 420px at 85% -10%,rgba(15,118,110,.18),transparent 60%),
+    radial-gradient(700px 340px at 0% 10%,rgba(245,158,11,.16),transparent 60%),
+    linear-gradient(160deg,#eefaf8,#f9fdfc 60%);
+  padding:3.4rem 0 3rem;
+}
+.hero-inner{display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;background:var(--brand-light);color:var(--brand-dark);
+  padding:.32rem .85rem;border-radius:999px;font-size:.82rem;font-weight:700;letter-spacing:.4px;margin-bottom:1rem;
+}
+.eyebrow .dot{width:8px;height:8px;border-radius:50%;background:var(--brand);animation:pulse 2.4s infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(15,118,110,.5)}50%{box-shadow:0 0 0 7px rgba(15,118,110,0)}}
+.hero h1{font-size:clamp(1.7rem,3.4vw,2.55rem);line-height:1.3;color:var(--brand-dark);letter-spacing:.5px;margin-bottom:1rem}
+.hero h1 em{font-style:normal;color:var(--accent);background:linear-gradient(transparent 62%,var(--accent-soft) 0)}
+.hero p.lead{color:var(--ink-soft);font-size:1.02rem;margin-bottom:1.5rem;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;border:none;cursor:pointer;
+  padding:.72rem 1.5rem;border-radius:999px;font-size:.96rem;font-weight:700;font-family:inherit;
+  transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(15,118,110,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);color:#fff;text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-dark);border:1px solid var(--line)}
+.btn-ghost:hover{background:var(--brand-light);transform:translateY(-2px);text-decoration:none}
+.hero-stats{display:flex;gap:1.8rem;margin-top:1.9rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.45rem;color:var(--brand-dark);line-height:1.2}
+.hero-stats div span{font-size:.84rem;color:var(--ink-soft)}
+.hero-media{position:relative}
+.hero-media img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;bottom:-16px;left:-14px;background:#fff;border-radius:14px;
+  padding:.7rem 1rem;box-shadow:var(--shadow);display:flex;align-items:center;gap:.6rem;font-size:.85rem;font-weight:700;color:var(--brand-dark);
+}
+.hero-badge .ring{width:34px;height:34px;border-radius:50%;background:conic-gradient(var(--brand) 0 78%,var(--line) 78% 100%);display:grid;place-items:center}
+.hero-badge .ring i{width:24px;height:24px;border-radius:50%;background:#fff;display:grid;place-items:center;font-style:normal;font-size:.62rem;color:var(--brand)}
+
+/* ===== 通用 section ===== */
+.section{padding:3.6rem 0}
+.section-head{max-width:760px;margin-bottom:2rem}
+.section-head h2{font-size:clamp(1.4rem,2.4vw,1.9rem);color:var(--brand-dark);margin-bottom:.6rem;letter-spacing:.4px}
+.section-head p{color:var(--ink-soft);font-size:.98rem}
+.tag{display:inline-block;font-size:.76rem;font-weight:700;color:var(--brand);background:var(--brand-light);padding:.2rem .7rem;border-radius:999px;margin-bottom:.6rem;letter-spacing:.6px}
+
+/* ===== 品牌故事 ===== */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.about-media img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;width:100%}
+.about-text p{color:var(--ink-soft);margin-bottom:.9rem}
+.about-points{list-style:none;display:grid;gap:.65rem;margin-top:1.1rem}
+.about-points li{display:flex;gap:.6rem;align-items:flex-start;font-size:.95rem;color:var(--ink)}
+.about-points li::before{content:"✓";flex:0 0 22px;height:22px;border-radius:50%;background:var(--brand-light);color:var(--brand-dark);display:grid;place-items:center;font-size:.75rem;font-weight:800;margin-top:.2rem}
+
+/* ===== 资讯卡片 ===== */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;margin-bottom:1.4rem}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.4rem .95rem;font-size:.86rem;font-weight:600;cursor:pointer;font-family:inherit;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{position:relative;min-width:210px;flex:1;max-width:300px}
+.search-box input{
+  width:100%;padding:.5rem .9rem .5rem 2.1rem;border:1px solid var(--line);border-radius:999px;
+  font-size:.9rem;font-family:inherit;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(15,118,110,.14)}
+.search-box svg{position:absolute;left:.72rem;top:50%;transform:translateY(-50%);width:15px;height:15px;stroke:var(--ink-soft);fill:none;stroke-width:2}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9ded9}
+.card-img{position:relative;overflow:hidden;aspect-ratio:16/10}
+.card-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-img img{transform:scale(1.06)}
+.card-tag{position:absolute;top:.7rem;left:.7rem;background:rgba(255,255,255,.94);color:var(--brand-dark);font-size:.72rem;font-weight:700;padding:.18rem .6rem;border-radius:999px}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.02rem;color:var(--brand-dark);line-height:1.45}
+.card-body p{font-size:.88rem;color:var(--ink-soft);flex:1}
+.card-meta{display:flex;align-items:center;justify-content:space-between;font-size:.8rem;color:var(--ink-soft);border-top:1px dashed var(--line);padding-top:.6rem;margin-top:.3rem}
+.card-actions{display:flex;gap:.5rem}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.28rem .65rem;font-size:.78rem;
+  display:inline-flex;align-items:center;gap:.3rem;color:var(--ink-soft);cursor:pointer;font-family:inherit;transition:all .2s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-light)}
+.icon-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#92400e}
+.icon-btn.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark)}
+.empty{grid-column:1/-1;text-align:center;padding:2.4rem 1rem;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* ===== 产品矩阵 ===== */
+.product-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.product{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.15rem;
+  transition:transform .25s,box-shadow .25s;
+}
+.product:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.product .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:1.2rem;margin-bottom:.8rem;
+  background:linear-gradient(135deg,var(--brand-light),#fff);border:1px solid var(--line);
+}
+.product h3{font-size:1rem;color:var(--brand-dark);margin-bottom:.4rem}
+.product p{font-size:.87rem;color:var(--ink-soft)}
+
+/* ===== 时间线 ===== */
+.timeline{position:relative;margin-top:1rem;padding-left:1.6rem}
+.timeline::before{content:"";position:absolute;left:.42rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--brand),var(--brand-light))}
+.tl-item{position:relative;padding-bottom:1.5rem}
+.tl-item::before{
+  content:"";position:absolute;left:-1.6rem;top:.42rem;width:12px;height:12px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);box-shadow:0 0 0 4px rgba(15,118,110,.1);
+}
+.tl-item h3{font-size:1rem;color:var(--brand-dark)}
+.tl-item .year{font-size:.78rem;font-weight:700;color:var(--accent);letter-spacing:.6px}
+.tl-item p{font-size:.89rem;color:var(--ink-soft);margin-top:.2rem}
+
+/* ===== FAQ ===== */
+.faq{display:grid;gap:.75rem;max-width:860px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;font-family:inherit;
+  padding:1rem 1.2rem;font-size:.96rem;font-weight:700;color:var(--brand-dark);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q .plus{flex:0 0 22px;height:22px;border-radius:50%;background:var(--brand-light);color:var(--brand-dark);display:grid;place-items:center;font-weight:800;font-size:.9rem;transition:transform .25s}
+.faq-item.open .plus{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 1.2rem 1.05rem;font-size:.9rem;color:var(--ink-soft)}
+
+/* ===== 互动/投票区 ===== */
+.join-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:1.5rem;align-items:stretch}
+.join-card{background:linear-gradient(150deg,var(--brand-dark),var(--brand));color:#e6fffa;border-radius:20px;padding:2rem;display:flex;flex-direction:column;justify-content:center;box-shadow:var(--shadow)}
+.join-card h2{color:#fff;font-size:1.5rem;margin-bottom:.6rem}
+.join-card p{font-size:.94rem;color:#c9f2ec;margin-bottom:1.2rem}
+.join-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.join-form input{
+  flex:1;min-width:170px;padding:.68rem 1rem;border-radius:999px;border:none;font-size:.92rem;font-family:inherit;color:var(--ink);
+}
+.join-form input:focus{outline:3px solid var(--accent)}
+.join-form button{padding:.68rem 1.3rem;border-radius:999px;border:none;background:var(--accent);color:#3b2400;font-weight:800;cursor:pointer;font-family:inherit;transition:transform .2s}
+.join-form button:hover{transform:translateY(-2px)}
+.join-msg{font-size:.85rem;margin-top:.7rem;min-height:1.2em;color:#fef3c7;font-weight:600}
+.side-card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:1.6rem}
+.side-card h3{font-size:1.05rem;color:var(--brand-dark);margin-bottom:.9rem}
+.mini-list{list-style:none;display:grid;gap:.8rem}
+.mini-list li{display:flex;gap:.7rem;align-items:flex-start;font-size:.9rem;color:var(--ink-soft)}
+.mini-list li b{color:var(--brand-dark);display:block;font-size:.92rem}
+.mini-num{flex:0 0 26px;height:26px;border-radius:8px;background:var(--brand-light);color:var(--brand-dark);display:grid;place-items:center;font-size:.78rem;font-weight:800}
+
+/* ===== 页脚 ===== */
+.site-footer{background:#0b3b37;color:#c6e7e2;padding:3rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.9rem;letter-spacing:.5px}
+.site-footer p{font-size:.88rem;color:#a8d4ce;line-height:1.8}
+.footer-links{list-style:none;display:grid;gap:.5rem}
+.footer-links a{color:#c6e7e2;font-size:.88rem}
+.footer-links a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8fc0b9}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:44px;height:44px;border-radius:50%;border:none;
+  background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .2s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark);transform:translateY(-3px)}
+
+/* ===== Toast ===== */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:99;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ===== 响应式 ===== */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem}
+  .hero-media{max-width:560px}
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .product-grid{grid-template-columns:repeat(2,1fr)}
+  .about-grid{grid-template-columns:1fr;gap:1.6rem}
+  .join-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:repeat(2,1fr);gap:1.6rem}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .main-nav{display:none;width:100%}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.15rem;padding-top:.6rem;border-top:1px solid var(--line);margin-top:.4rem}
+  .main-nav a{padding:.6rem .8rem}
+  .nav-wrap{flex-wrap:wrap}
+  .cards{grid-template-columns:1fr}
+  .product-grid{grid-template-columns:1fr}
+  .hero{padding:2.4rem 0 2.2rem}
+  .section{padding:2.6rem 0}
+  .hero-stats{gap:1.2rem}
+  .footer-grid{grid-template-columns:1fr}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .search-box{max-width:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a href="#main" class="sr-only">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a href="#top" class="logo" aria-label="芒果mg0635cc 首页">
+      <span class="logo-mark" aria-hidden="true">芒</span>
+      芒果mg0635cc
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌故事</a></li>
+        <li><a href="#news">芒果资讯</a></li>
+        <li><a href="#products">产品矩阵</a></li>
+        <li><a href="#journey">发展历程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join" class="nav-cta">加入社区</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="heroTitle">
+    <div class="container hero-inner">
+      <div>
+        <span class="eyebrow"><span class="dot" aria-hidden="true"></span>芒果生活方式 · 官方数字平台</span>
+        <h1 id="heroTitle">芒果mg0635cc，让每一份<em>芒果风味</em>都有归属</h1>
+        <p class="lead">芒果mg0635cc 是一个面向芒果爱好者与芒果品牌伙伴的数字内容平台，围绕芒果产品、芒果资讯、芒果社区与会员服务，记录真实、清爽、有温度的芒果生活方式。在这里，读懂芒果，也读懂喜欢芒果的人。</p>
+        <div class="hero-actions">
+          <a href="#news" class="btn btn-primary">浏览芒果资讯</a>
+          <a href="#about" class="btn btn-ghost">了解品牌故事</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>128+</strong><span>芒果资讯专题</span></div>
+          <div><strong>36</strong><span>合作芒果产区</span></div>
+          <div><strong>4.9</strong><span>社区满意度评分</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1553279768-865429fa0078?auto=format&fit=crop&w=900&q=70" alt="成熟芒果切片与果肉特写，呈现芒果mg0635cc品牌的清新芒果风味" width="900" height="675" loading="eager">
+        <div class="hero-badge"><span class="ring" aria-hidden="true"><i>78%</i></span>芒果爱好者年度回访率</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="about" aria-labelledby="aboutTitle">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-media">
+          <img src="https://images.unsplash.com/photo-1605027990121-cbae9e0642df?auto=format&fit=crop&w=880&q=70" alt="芒果园中挂满枝头的金黄芒果，呼应芒果mg0635cc对芒果产地的长期关注" width="880" height="704" loading="lazy">
+        </div>
+        <div class="about-text">
+          <span class="tag">品牌故事</span>
+          <h2 id="aboutTitle">从一颗芒果出发，构建芒果生活方式的表达</h2>
+          <p>芒果mg0635cc 起步于对芒果风味的长期观察。团队走访多个芒果主产区，记录采摘、分选、运输与品鉴环节，把真实的芒果信息整理成可读、可查、可分享的内容体系。</p>
+          <p>我们相信，芒果不只是一类水果，更是一种轻快、明亮、乐于分享的生活态度。芒果mg0635cc 用内容把芒果产区、芒果产品与芒果爱好者连接起来，让每一次了解芒果的过程都更简单。</p>
+          <ul class="about-points">
+            <li>持续更新芒果产地与芒果品种的观察笔记，信息可追溯。</li>
+            <li>以芒果为主题的图文内容，兼顾阅读体验与移动端浏览。</li>
+            <li>建立芒果会员与芒果社区机制，鼓励真实分享与友好讨论。</li>
+            <li>坚持清爽视觉与克制表达，让芒果内容回到内容本身。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="news" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">芒果资讯</span>
+        <h2 id="newsTitle">芒果mg0635cc 精选芒果资讯与观察</h2>
+        <p>围绕芒果品种、芒果产区、芒果消费与芒果生活方式，芒果mg0635cc 定期整理值得一读的芒果内容。使用标签筛选或搜索框，快速找到你关心的芒果话题。</p>
+      </div>
+      <div class="toolbar">
+        <div class="filters" role="group" aria-label="芒果资讯标签筛选">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="品种">品种观察</button>
+          <button class="chip" data-filter="产区">产区笔记</button>
+          <button class="chip" data-filter="消费">消费趋势</button>
+          <button class="chip" data-filter="生活">芒果生活</button>
+        </div>
+        <div class="search-box">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><line x1="16.5" y1="16.5" x2="21" y2="21"></line></svg>
+          <label for="newsSearch" class="sr-only">搜索芒果资讯</label>
+          <input type="search" id="newsSearch" placeholder="搜索芒果资讯，例如：芒果品种">
+        </div>
+      </div>
+      <div class="cards" id="newsGrid">
+        <article class="card" data-cat="品种" data-keywords="芒果品种 台农 桂七 风味">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1622886333064-5b3b3b3b1f2c?auto=format&fit=crop&w=700&q=65" alt="台农芒果与桂七芒果摆放在木盘中，用于芒果mg0635cc品种观察栏目" width="700" height="437" loading="lazy">
+            <span class="card-tag">品种观察</span>
+          </div>
+          <div class="card-body">
+            <h3>芒果品种观察：台农、桂七与贵妃的风味差异</h3>
+            <p>不同芒果品种在甜度、纤维与香气上差异明显。芒果mg0635cc 从果肉质地与成熟节奏切入，梳理常见芒果品种的辨识要点，帮助读者建立自己的芒果风味坐标。</p>
+            <div class="card-meta">
+              <span>2026-11-18</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" data-base="46" aria-pressed="false">♥ <span>46</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+                <button class="icon-btn copy-btn" data-text="芒果品种观察：台农、桂七与贵妃的风味差异">⧉ 复制</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="产区" data-keywords="芒果产区 海南 广西 攀枝花">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1591073113125-e46713c829ed?auto=format&fit=crop&w=700&q=65" alt="阳光下的芒果产区果树与果实，展示芒果mg0635cc产区笔记内容" width="700" height="437" loading="lazy">
+            <span class="card-tag">产区笔记</span>
+          </div>
+          <div class="card-body">
+            <h3>芒果产区笔记：海南、广西与攀枝花的成熟时间表</h3>
+            <p>芒果产区的气候节奏决定了芒果上市时间。芒果mg0635cc 整理了主要芒果产区的成熟窗口与运输特点，为关注芒果品质的读者提供一份可参考的芒果时间表。</p>
+            <div class="card-meta">
+              <span>2026-11-06</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" data-base="39" aria-pressed="false">♥ <span>39</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+                <button class="icon-btn copy-btn" data-text="芒果产区笔记：海南、广西与攀枝花的成熟时间表">⧉ 复制</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="消费" data-keywords="芒果消费 趋势 芒果甜品 芒果饮品">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1546173159-315724a31696?auto=format&fit=crop&w=700&q=65" alt="芒果甜品与芒果饮品组合，对应芒果mg0635cc消费趋势专题" width="700" height="437" loading="lazy">
+            <span class="card-tag">消费趋势</span>
+          </div>
+          <div class="card-body">
+            <h3>芒果消费趋势：从鲜果到芒果甜品的日常化</h3>
+            <p>芒果正在从季节性鲜果走向全年可感的芒果甜品与芒果饮品。芒果mg0635cc 观察芒果消费场景的变化，讨论芒果口味如何融入下午茶与轻食日常。</p>
+            <div class="card-meta">
+              <span>2026-10-27</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" data-base="52" aria-pressed="false">♥ <span>52</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+                <button class="icon-btn copy-btn" data-text="芒果消费趋势：从鲜果到芒果甜品的日常化">⧉ 复制</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="生活" data-keywords="芒果生活 芒果食谱 芒果早餐">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=700&q=65" alt="芒果切片搭配早餐酸奶与麦片，呈现芒果mg0635cc芒果生活方式" width="700" height="437" loading="lazy">
+            <span class="card-tag">芒果生活</span>
+          </div>
+          <div class="card-body">
+            <h3>芒果生活方式：一份芒果早餐的三种打开方式</h3>
+            <p>把芒果放进早餐，是一天里最简单的仪式感。芒果mg0635cc 分享芒果酸奶碗、芒果吐司与芒果冰沙的搭配思路，让芒果成为轻快生活的起点。</p>
+            <div class="card-meta">
+              <span>2026-10-15</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" data-base="61" aria-pressed="false">♥ <span>61</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+                <button class="icon-btn copy-btn" data-text="芒果生活方式：一份芒果早餐的三种打开方式">⧉ 复制</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="品种" data-keywords="芒果品种 芒果香气 芒果成熟度">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1519096845289-95806ee03a1a?auto=format&fit=crop&w=700&q=65" alt="切开的芒果果肉与果核特写，用于芒果mg0635cc成熟度判断内容" width="700" height="437" loading="lazy">
+            <span class="card-tag">品种观察</span>
+          </div>
+          <div class="card-body">
+            <h3>芒果成熟度判断：香气、手感与果皮的三条线索</h3>
+            <p>芒果成熟度影响口感与保存。芒果mg0635cc 从香气浓度、果皮颜色与轻按手感三个维度，整理芒果成熟度判断的实用经验，减少挑选芒果时的犹豫。</p>
+            <div class="card-meta">
+              <span>2026-09-29</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" data-base="33" aria-pressed="false">♥ <span>33</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+                <button class="icon-btn copy-btn" data-text="芒果成熟度判断：香气、手感与果皮的三条线索">⧉ 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="产区" data-keywords="芒果产区 芒果采摘 芒果运输">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1535591273668-578e31182c4f?auto=format&fit=crop&w=700&q=65" alt="芒果采摘与装箱场景，对应芒果mg0635cc产区与供应链观察" width="700" height="437" loading="lazy">
+            <span class="card-tag">产区笔记</span>
+          </div>
+          <div class="card-body">
+            <h3>芒果产区笔记：采摘、分选与运输的一段旅程</h3>
+            <p>一颗芒果从枝头到餐桌，要经历采摘、分选、预冷与运输。芒果mg0635cc 以产区视角记录芒果供应链的关键节点，让芒果品质话题更具体。</p>
+            <div class="card-meta">
+              <span>2026-09-12</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" data-base="28" aria-pressed="false">♥ <span>28</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+                <button class="icon-btn copy-btn" data-text="芒果产区笔记：采摘、分选与运输的一段旅程">⧉ 复制</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="empty" id="emptyTip" hidden>没有找到匹配的芒果资讯，试试其他芒果关键词。</div>
+    </div>
+  </section>
+
+  <section class="section" id="products" aria-labelledby="productsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">产品矩阵</span>
+        <h2 id="productsTitle">芒果mg0635cc 的芒果服务与内容产品</h2>
+        <p>从内容阅读到社区互动，芒果mg0635cc 以芒果为核心，搭建可持续的芒果信息服务与芒果爱好者协作网络。</p>
+      </div>
+      <div class="product-grid">
+        <div class="product">
+          <div class="ico" aria-hidden="true">📖</div>
+          <h3>芒果资讯库</h3>
+          <p>系统整理芒果品种、芒果产区与芒果消费内容，按标签分类查阅，适合持续关注芒果话题的读者。</p>
+        </div>
+        <div class="product">
+          <div class="ico" aria-hidden="true">🧭</div>
+          <h3>芒果产区地图</h3>
+          <p>以可视化方式呈现主要芒果产区的成熟时间与风味特点，帮助读者建立对芒果产地的空间认知。</p>
+        </div>
+        <div class="product">
+          <div class="ico" aria-hidden="true">💬</div>
+          <h3>芒果社区</h3>
+          <p>面向芒果爱好者的分享空间，鼓励围绕芒果食谱、芒果挑选与芒果保存展开友好讨论。</p>
+        </div>
+        <div class="product">
+          <div class="ico" aria-hidden="true">🎟️</div>
+          <h3>芒果会员</h3>
+          <p>提供芒果专题推送、芒果线下品鉴活动报名与芒果内容共创机会，让关注芒果的人更靠近产区。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="journey" aria-labelledby="journeyTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">发展历程</span>
+        <h2 id="journeyTitle">芒果mg0635cc 与芒果同行的几个阶段</h2>
+        <p>芒果mg0635cc 的成长节奏，与芒果产区的季节节拍保持一致。以下节点记录了平台在芒果内容领域的持续投入。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <span class="year">2021</span>
+          <h3>芒果内容起步</h3>
+          <p>芒果mg0635cc 以芒果品种笔记为起点，开始系统整理芒果风味描述与芒果选购经验。</p>
+        </div>
+        <div class="tl-item">
+          <span class="year">2022</span>
+          <h3>芒果产区走访</h3>
+          <p>团队走访海南与广西芒果产区，记录芒果采摘与分选流程，形成第一批芒果产区观察内容。</p>
+        </div>
+        <div class="tl-item">
+          <span class="year">2023</span>
+          <h3>芒果社区上线</h3>
+          <p>芒果爱好者可以在社区分享芒果食谱与芒果保存方法，芒果mg0635cc 逐步形成内容与互动的双轮结构。</p>
+        </div>
+        <div class="tl-item">
+          <span class="year">2024</span>
+          <h3>芒果会员体系建立</h3>
+          <p>推出芒果会员服务，围绕芒果专题、芒果品鉴与芒果内容共创，建立更稳定的芒果读者关系。</p>
+        </div>
+        <div class="tl-item">
+          <span class="year">2026</span>
+          <h3>芒果内容全面升级</h3>
+          <p>芒果mg0635cc 完成移动端阅读体验升级，芒果资讯检索、芒果标签筛选与互动功能同步优化。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">常见问题</span>
+        <h2 id="faqTitle">关于芒果mg0635cc 的常见问答</h2>
+        <p>这里汇总了读者最常提出的芒果相关问题，帮助你更快了解芒果mg0635cc 的内容与服务。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">芒果mg0635cc 主要提供哪些芒果内容？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>芒果mg0635cc 主要提供芒果品种观察、芒果产区笔记、芒果消费趋势与芒果生活方式图文，内容按标签分类，支持站内搜索与筛选。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何挑选成熟度合适的芒果？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以从香气、果皮颜色与轻按手感三个角度判断。芒果mg0635cc 建议优先选择香气自然、果皮有弹性且无明显凹陷的芒果，并按照品种特性安排食用时间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">芒果社区的分享规则是什么？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>芒果社区鼓励围绕芒果食谱、芒果选购与芒果保存进行真实分享，反对夸大宣传与无依据的芒果功效描述，保持讨论清爽友好。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">芒果会员能获得哪些权益？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>芒果会员可获得芒果专题推送、芒果品鉴活动报名优先权与芒果内容共创机会，具体权益以芒果mg0635cc 当期公告为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">内容可以引用或分享吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>欢迎在注明来源为芒果mg0635cc 的前提下分享芒果资讯内容。如需整篇转载或商业合作，请通过页脚联系方式与我们沟通。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="join" aria-labelledby="joinTitle">
+    <div class="container join-grid">
+      <div class="join-card">
+        <h2 id="joinTitle">加入芒果mg0635cc 芒果社区</h2>
+        <p>订阅芒果专题推送，第一时间收到芒果产区动态、芒果品种笔记与芒果活动信息。我们只发送与芒果相关的内容。</p>
+        <form class="join-form" id="joinForm" novalidate>
+          <label for="joinEmail" class="sr-only">请输入邮箱地址</label>
+          <input type="email" id="joinEmail" placeholder="请输入你的邮箱地址" autocomplete="email" required>
+          <button type="submit">订阅芒果资讯</button>
+        </form>
+        <p class="join-msg" id="joinMsg" role="status" aria-live="polite"></p>
+      </div>
+      <aside class="side-card" aria-labelledby="hotTitle">
+        <h3 id="hotTitle">本周芒果热读</h3>
+        <ul class="mini-list">
+          <li><span class="mini-num">1</span><span><b>芒果品种风味对照表</b>从甜度到纤维感，一张表看懂常见芒果品种。</span></li>
+          <li><span class="mini-num">2</span><span><b>芒果保存的三个误区</b>冷藏、常温与催熟，芒果保存方式影响口感。</span></li>
+          <li><span class="mini-num">3</span><span><b>芒果冰沙的黄金比例</b>果肉、冰块与乳制品的搭配，决定一杯芒果冰沙的层次。</span></li>
+          <li><span class="mini-num">4</span><span><b>芒果产区的清晨</b>记录芒果采摘前的那段安静时光与产区日常。</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" id="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>关于芒果mg0635cc</h3>
+        <p>芒果mg0635cc 是聚焦芒果品牌与芒果生活方式的数字内容平台，持续输出芒果品种、芒果产区与芒果消费相关的可读内容，记录真实的芒果日常。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul class="footer-links">
+          <li><a href="#about">品牌故事</a></li>
+          <li><a href="#news">芒果资讯</a></li>
+          <li><a href="#products">产品矩阵</a></li>
+          <li><a href="#journey">发展历程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>芒果专题</h3>
+        <ul class="footer-links">
+          <li><a href="#news">芒果品种观察</a></li>
+          <li><a href="#news">芒果产区笔记</a></li>
+          <li><a href="#news">芒果消费趋势</a></li>
+          <li><a href="#faq">芒果常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与合作</h3>
+        <p>内容合作与芒果品牌共建，欢迎通过站内订阅表单留下联系邮箱，我们会按芒果专题分类回复。</p>
+        <p style="margin-top:.5rem;color:#8fc0b9">更新日期：2026年12月3日</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 芒果mg0635cc 保留所有权利</span>
+      <span>芒果品牌数字平台 · 芒果生活方式资讯</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"芒果mg0635cc",
+  "alternateName":"芒果mg0635cc 芒果品牌数字平台",
+  "url":"https://www.mangomg0635cc.example",
+  "description":"芒果mg0635cc是聚焦芒果品牌与芒果生活方式的官方信息平台，提供芒果产品资讯、品牌故事、会员服务与常见问题解答。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"芒果mg0635cc",
+    "slogan":"让每一份芒果风味都有归属"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.mangomg0635cc.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.querySelectorAll('a').forEach(function(link){
+    link.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 菜单';
+      }
+    });
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* 资讯标签筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#newsGrid .card');
+  var searchInput = document.getElementById('newsSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat') || '';
+      var kw = (card.getAttribute('data-keywords') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var matchCat = currentFilter === 'all' || cat === currentFilter;
+      var matchQuery = !q || kw.indexOf(q) !== -1 || text.indexOf(q) !== -1;
+      var show = matchCat && matchQuery;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-base'), 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      span.textContent = liked ? base + 1 : base;
+      if(liked) showToast('已点赞这条芒果资讯');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏，可在个人中心查看' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = btn.getAttribute('data-text') || document.title;
+      var url = location.href.split('#')[0] + '#news';
+      var full = text + ' - 芒果mg0635cc ' + url;
+      function fallbackCopy(){
+        var ta = document.createElement('textarea');
+        ta.value = full;
+        ta.setAttribute('readonly','');
+        ta.style.position = 'absolute';
+        ta.style.left = '-9999px';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); showToast('链接已复制'); }
+        catch(e){ showToast('复制失败，请手动复制'); }
+        document.body.removeChild(ta);
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(full).then(function(){
+          showToast('链接已复制');
+        }).catch(fallbackCopy);
+      } else {
+        fallbackCopy();
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('#faqList .faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        other.querySelector('.faq-a').style.maxHeight = null;
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 订阅表单 */
+  var joinForm = document.getElementById('joinForm');
+  var joinEmail = document.getElementById('joinEmail');
+  var joinMsg = document.getElementById('joinMsg');
+  joinForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = (joinEmail.value || '').trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      joinMsg.textContent = '请输入有效的邮箱地址，以便接收芒果资讯。';
+      joinEmail.focus();
+      return;
+    }
+    joinMsg.textContent = '订阅成功，芒果mg0635cc 将向 ' + v + ' 发送芒果专题推送。';
+    showToast('订阅成功，感谢关注芒果资讯');
+    joinForm.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* 导航高亮（滚动监听） */
+  var sections = ['about','news','products','journey','faq','join'];
+  var navLinks = document.querySelectorAll('.main-nav a');
+  function highlight(){
+    var pos = window.scrollY + 140;
+    var current = '';
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= pos) current = id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  }
+  window.addEventListener('scroll', highlight, { passive: true });
+  highlight();
+})();
+</script>
+</body>
+                   </html>
